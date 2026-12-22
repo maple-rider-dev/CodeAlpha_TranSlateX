@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <meta name="description" content="TranSlateX — fast, free text translation across 79 languages with auto-detect, text-to-speech and one-click copy." />
+    <meta name="application-name" content="TranSlateX" />
+    <meta property="og:title" content="TranSlateX — Translate anything, instantly" />
+    <meta property="og:description" content="Fast, free text translation across 79 languages." />
+    <meta property="og:type" content="website" />
+    <title>TranSlateX — Translate anything, instantly</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      // Apply the saved/system theme before first paint to avoid a light-mode flash.
+      try {
+        var theme = localStorage.getItem("translatex-theme");
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <noscript>TranSlateX needs JavaScript to run.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
