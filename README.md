@@ -456,9 +456,6 @@ Let's make TranSlateX better together!
 
 ---
 
-## 📄 License
-
-Please check the repository for license information before reusing or distributing this project.
 
 ---
 
