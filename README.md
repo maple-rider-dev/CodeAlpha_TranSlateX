@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌍 TranSlateX
 
 ### Translate anything. Understand everything.
@@ -366,3 +367,7 @@ Contributions and suggestions are welcome!
 <p align="center">
   <b>🌍 TranSlateX — Breaking language barriers, one translation at a time.</b>
 </p>
+=======
+# CodeAlpha_TranSlateX
+🌍 A full-stack translation platform supporting 79 languages, built with React, TypeScript &amp; FastAPI. Features auto-detection, text-to-speech, translation history, and secure API integration.
+>>>>>>> 03e362c5286205aba3ac9321a9cb0a3bd82a00c7
