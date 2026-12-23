@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+---
 # 🌍 TranSlateX
 
 ### Translate anything. Understand everything.
