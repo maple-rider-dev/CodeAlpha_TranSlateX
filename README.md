@@ -1,373 +1,309 @@
-<head
-# 🌍 TranSlateX
+# 🌐 TranSlateX — Translate Anything. Understand Everything.
 
-### Translate anything. Understand everything.
+\<p align="center">
+&#x20; \<strong>A modern, full-stack multilingual translation platform built to make communication across languages effortless.\</strong>
+\</p>
 
-**TranSlateX** is a free, full-stack translation web application that helps people translate text between **79 languages** through a clean, responsive, and easy-to-use interface.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" />
+\</p>
 
-It includes useful tools such as automatic language detection, text-to-speech, translation history, and light/dark themes. You can run it locally without adding an API key.
-
-> **Built with:** React · TypeScript · Vite · Python · FastAPI
-
----
-
-## ✨ What can TranSlateX do?
-
-| Feature | What it means |
-|---|---|
-| 🌐 **79 languages** | Translate text between a wide range of supported languages. |
-| 🔎 **Automatic detection** | Let the app detect the language of your input automatically. |
-| 🔤 **Smart language search** | Find languages by typing their names. The search also works without accents, such as `espanol` for Español. |
-| 🔄 **Swap languages** | Switch the source and target languages, along with their text. |
-| 📋 **Copy and download** | Copy a translation or save it as a `.txt` file. |
-| 🔊 **Text-to-speech** | Listen to the original text or its translation. |
-| ⭐ **Translation history** | Revisit previous translations and star your favourites. History is stored in your browser. |
-| 🌙 **Light and dark themes** | Choose a theme or follow your device's system preference. |
-| ⌨️ **Keyboard shortcut** | Press `Ctrl + Enter` (or `⌘ + Enter` on Mac) to translate. |
-| 📱 **Responsive design** | Use the app on desktop, tablet, or mobile screens, down to 320px wide. |
-
-The app also provides helpful messages for common problems, such as empty input, connection issues, server errors, timeouts, and provider quota limits.
+\<p align="center">
+&#x20; \<a href="#-overview">Overview\</a> •
+&#x20; \<a href="#-features">Features\</a> •
+&#x20; \<a href="#-tech-stack">Tech Stack\</a> •
+&#x20; \<a href="#-installation">Installation\</a> •
+&#x20; \<a href="#-architecture">Architecture\</a>
+\</p>
 
 ---
 
-## 🖥️ See how it works
+## ✨ Overview
 
-1. Enter the text you want to translate.
-2. Choose the language you are translating from, or select **Auto-detect**.
-3. Choose the language you want to translate into.
-4. Press **Translate**.
-5. Copy, download, or listen to the result.
+**TranSlateX** is a free, full-stack translation web application designed to simplify multilingual communication.
 
-That's it!
+Supporting **79 languages**, it provides an intuitive workspace where users can translate text, detect languages automatically, listen to translated content, and access their translation history.
+
+Built with a modern React + TypeScript frontend and a Python FastAPI backend, TranSlateX combines functionality, performance, and a clean user experience in one application.
+
+### Why TranSlateX?
+
+- 🌍 Break language barriers with multilingual translation.
+- ⚡ Enjoy a clean and responsive translation experience.
+- 🔊 Listen to translated text with text-to-speech.
+- 🧠 Automatically identify the input language.
+- 🕘 Access previous translations through history.
+- 🎨 Switch between elegant light and dark themes.
 
 ---
 
-## 🛠️ Technology behind the project
+## 🚀 Features
 
-TranSlateX uses a separate frontend and backend. This makes the application easier to maintain and allows the browser to communicate with the translation service through the backend.
+| Feature                    | Description                                            |
+| -------------------------- | ------------------------------------------------------ |
+| 🌍 79 Languages            | Translate between a wide range of supported languages. |
+| 🔍 Auto Language Detection | Automatically identify the source language.            |
+| 🔊 Text-to-Speech          | Listen to text using speech functionality.             |
+| 📋 Copy Translation        | Quickly copy translated content.                       |
+| 🕘 Translation History     | Keep track of previous translations.                   |
+| 🌙 Dark & Light Mode       | Choose a comfortable visual experience.                |
+| 📱 Responsive UI           | Designed for different screen sizes.                   |
+| ⚡ FastAPI Backend          | Python-powered backend API.                            |
 
-| Technology | How it is used |
-|---|---|
-| **React 18** | Builds the user interface. |
-| **TypeScript** | Adds type safety to the frontend code. |
-| **Vite** | Runs the frontend development server and creates production builds. |
-| **Python** | Powers the backend application. |
-| **FastAPI** | Creates the API that connects the frontend to translation providers. |
-| **Pydantic** | Validates API request and response data. |
-| **httpx** | Sends requests to translation providers. |
-| **pytest** | Tests the backend API. |
-| **Vitest + React Testing Library** | Tests frontend components and behaviour. |
+---
 
-### How the application works
+## 🖥️ Application Preview
+
+\<p align="center">
+&#x20; \<strong>TranSlateX — Your multilingual workspace\</strong>
+\</p>
+
+\<!-- Add your actual application screenshots here -->
+
+\<p align="center">
+&#x20; \<i>Application screenshots coming soon.\</i>
+\</p>
+
+---
+
+## 🛠️ Tech Stack
+
+TranSlateX uses a modern full-stack architecture.
+
+### Frontend
+
+- **React** — Component-based user interface.
+- **TypeScript** — Type-safe JavaScript development.
+- **Vite** — Fast frontend development and build tooling.
+- **CSS3** — Responsive application styling.
+
+### Backend
+
+- **Python** — Backend application logic.
+- **FastAPI** — REST API development.
+- **Pydantic** — Data validation and schema management.
+
+### Development Tools
+
+- Git & GitHub
+- npm
+- Python Virtual Environment
+- Pytest
+- Vite
+
+---
+
+## 🏗️ Architecture
+
+TranSlateX follows a frontend-backend architecture.
 
 ```text
-        You enter text
-              |
-              v
-      React + TypeScript
-        (Frontend)
-              |
-              v
-        FastAPI Backend
-          (Python)
-              |
-              v
-     Translation Provider
-       MyMemory / Google
-              |
-              v
-      Translated result
-              |
-              v
-       Shown in the app
+             USER
+               |
+               ▼
+       REACT FRONTEND
+       (TypeScript + Vite)
+               |
+               ▼
+        API REQUEST
+               |
+               ▼
+       PYTHON BACKEND
+           (FastAPI)
+               |
+               ▼
+       TRANSLATION SERVICE
+               |
+               ▼
+        API RESPONSE
+               |
+               ▼
+       TRANSLATED OUTPUT
+               |
+               ▼
+             USER
 ```
 
-The frontend sends translation requests to the FastAPI backend. The backend contacts the selected translation provider and returns the result to the app.
+**How it works:**
 
-**Security note:** Provider API keys are kept on the backend and are not sent to the browser.
+1. The user enters text and selects the target language.
+2. The frontend sends a request to the FastAPI backend.
+3. The backend processes the translation request.
+4. The translated result is returned to the frontend.
+5. The user can copy, listen to, or revisit the translation.
 
 ---
 
-## 🌐 Translation providers
+## ⚙️ Installation & Setup
 
-TranSlateX supports two translation providers:
+Follow these steps to run TranSlateX locally.
 
-| Provider | Default behaviour | API key |
-|---|---|---|
-| [MyMemory](https://mymemory.translated.net/doc/spec.php) | Used by default | Not required |
-| [Google Cloud Translation v2](https://cloud.google.com/translate/docs/reference/rest/v2/translate) | Used when a Google key is configured | Required; paid service |
+### Prerequisites
 
-### A small engineering challenge
+Make sure you have installed:
 
-The MyMemory provider limits each request to **500 bytes**. To handle longer text, the backend splits it into smaller pieces, translates those pieces in parallel, and joins the results while preserving line breaks.
+- Python 3.10+
+- Node.js and npm
+- Git
 
-Anonymous MyMemory usage is limited to approximately **5,000 characters per day per IP address**. Setting `MYMEMORY_EMAIL` can raise the limit to approximately **50,000 characters**. These are provider limits, not limits created by TranSlateX.
-
----
-
-## 🚀 Run TranSlateX on your computer
-
-Want to try the project yourself or explore the code? Follow these steps.
-
-### 1. Install the requirements
-
-Make sure you have:
-
-- **Python 3.10 or newer**
-- **Node.js 18 or newer**
-- **npm** (usually installed with Node.js)
-- **Git** (optional, if you want to clone the repository)
-
-Check your versions in a terminal:
-
-```bash
-python --version
-node --version
-npm --version
-```
-
-### 2. Get the project
-
-If you have Git installed, open a terminal and run:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/maple-rider-dev/CodeAlpha_TranSlateX.git
+
 cd CodeAlpha_TranSlateX
 ```
 
-Alternatively, download the repository as a ZIP from GitHub and extract it.
-
-### 3. Start the backend
-
-Open a terminal in the project's main folder.
-
-Create a Python virtual environment:
+### 2. Set up the backend
 
 ```bash
-python -m venv .venv
+cd backend
+
+python -m venv venv
 ```
 
-Activate it on **Windows PowerShell**:
+Activate the virtual environment.
+
+**Windows PowerShell:**
 
 ```powershell
-.\.venv\Scripts\Activate.ps1
+.\venv\Scripts\Activate.ps1
 ```
 
-On **macOS or Linux**:
+Install dependencies:
 
 ```bash
-source .venv/bin/activate
+pip install -r ../requirements.txt
 ```
 
-Install the Python packages:
+Start the backend:
 
 ```bash
-pip install -r requirements.txt
+uvicorn app.main:app --reload
 ```
 
-Start the backend server:
+Backend API documentation:
 
-```bash
-uvicorn app.main:app --app-dir backend --reload
+```text
+http://127.0.0.1:8000/docs
 ```
 
-If it starts successfully, the backend will be available at:
+### 3. Set up the frontend
 
-- API: http://localhost:8000
-- Interactive API documentation: http://localhost:8000/docs
-
-**Keep this terminal running.**
-
-### 4. Start the frontend
-
-Open a **second terminal** in the project folder. Move into the frontend folder:
+Open another terminal:
 
 ```bash
 cd frontend
-```
 
-Install the frontend packages:
-
-```bash
 npm install
-```
 
-Start the frontend:
-
-```bash
 npm run dev
 ```
 
-Open this address in your browser:
-
-**http://localhost:5173**
-
-🎉 TranSlateX should now be running locally!
-
-> **Important:** Both the backend and frontend terminals must remain open while you use the app.
+Open the local development URL displayed by Vite in your terminal.
 
 ---
 
-## ⚙️ Optional configuration
-
-You do not need an API key for the default MyMemory provider.
-
-If you want to change settings, copy `.env.example` to `backend/.env` and edit the values:
-
-| Setting | Purpose | Default |
-|---|---|---|
-| `MYMEMORY_EMAIL` | Email used to increase the MyMemory free daily quota | Empty |
-| `GOOGLE_TRANSLATE_API_KEY` | Enables Google Cloud Translation when configured | Empty |
-| `FRONTEND_ORIGINS` | Allowed frontend origins for CORS | `http://localhost:5173,http://127.0.0.1:5173` |
-| `MAX_TEXT_LENGTH` | Maximum input length for a translation | `5000` |
-| `REQUEST_TIMEOUT` | Maximum provider request time in seconds | `15` |
-
-Keep secret keys in the backend environment file. **Never commit real API keys or passwords to GitHub.**
-
----
-
-## 🔌 API endpoints
-
-The backend provides three main endpoints:
-
-| Method | Endpoint | Purpose |
-|---|---|---|
-| `GET` | `/api/health` | Checks whether the backend is running. |
-| `GET` | `/api/languages` | Returns the supported languages. |
-| `POST` | `/api/translate` | Translates the submitted text. |
-
-You can explore and try these endpoints through the interactive API documentation:
-
-http://localhost:8000/docs
-
----
-
-## 🧪 Run the tests
-
-Tests help check that the application works as expected.
-
-### Backend tests
-
-Run this from the project root, with your Python virtual environment activated:
-
-```bash
-pytest
-```
-
-### Frontend tests
-
-Move into the frontend folder:
-
-```bash
-cd frontend
-npm test
-```
-
-### Create a production frontend build
-
-While inside the frontend folder, run:
-
-```bash
-npm run build
-```
-
-The tests use mocked translation providers, so the automated test suite does not need to contact the real translation services.
-
----
-
-## 📁 Project structure
-
-Here is a simplified view of the important folders and files:
+## 📂 Project Structure
 
 ```text
 CodeAlpha_TranSlateX/
 │
 ├── backend/
-│   ├── app/
-│   │   ├── config.py                 # Application settings
-│   │   ├── languages.py              # Supported languages
-│   │   ├── main.py                   # FastAPI routes and error handling
-│   │   ├── schemas.py                # API data validation
-│   │   └── services/
-│   │       └── translator.py         # Translation providers and text splitting
-│   └── tests/
-│       └── test_api.py               # Backend tests
+│   └── app/
+│       ├── services/
+│       │   └── translator.py
+│       ├── config.py
+│       ├── languages.py
+│       ├── main.py
+│       └── schemas.py
 │
 ├── frontend/
-│   ├── public/                       # Public assets
+│   ├── public/
 │   └── src/
-│       ├── App.tsx                   # Main translator interface
-│       ├── components/               # Reusable UI components
-│       ├── hooks/                    # Theme and speech hooks
-│       ├── services/                 # API communication
-│       ├── utils/                    # Helper functions
-│       └── styles.css                # Application styles
+│       ├── components/
+│       ├── hooks/
+│       ├── services/
+│       ├── utils/
+│       ├── App.tsx
+│       ├── main.tsx
+│       └── styles.css
 │
-├── .env.example                      # Example backend configuration
-├── pytest.ini                        # pytest configuration
-├── requirements.txt                  # Python dependencies
-└── README.md                         # Project documentation
+├── backend/tests/
+├── .env.example
+├── .gitignore
+├── .gitattributes
+├── pytest.ini
+├── requirements.txt
+└── README.md
 ```
 
 ---
 
-## ♿ Accessibility and user experience
+## 🧪 Testing
 
-The project also focuses on making the interface comfortable and accessible:
+Backend tests are included using Pytest.
 
-- Keyboard-friendly language selection and navigation.
-- Screen-reader labels and live announcements.
-- Visible focus states.
-- Reduced-motion support.
-- Responsive layouts for small screens.
-- Clear feedback for loading, success, and error states.
+From the project root:
 
----
-
-## 🎯 What I learned from building this project
-
-Building TranSlateX helped me practise and understand:
-
-- Creating a full-stack application with React and FastAPI.
-- Designing REST API endpoints.
-- Connecting a frontend to external APIs through a backend.
-- Validating user input and handling API errors.
-- Working with asynchronous Python requests.
-- Splitting and processing long text without losing line breaks.
-- Managing frontend state with React.
-- Building responsive and accessible user interfaces.
-- Writing automated tests for frontend and backend code.
-- Keeping API keys on the server instead of exposing them in the browser.
+```bash
+pytest
+```
 
 ---
 
-## 👨‍💻 About the developer
+## 🔮 Future Improvements
 
-Hi, I'm **Rohan**, a developer interested in building practical applications and learning through real-world projects.
+Some potential directions for future development:
 
-TranSlateX was built as part of my **CodeAlpha internship**. It gave me an opportunity to work across frontend development, backend API design, integration, testing, and user experience.
-
-I'm open to feedback, collaboration, internships, and software development opportunities.
-
----
-
-## 🤝 Feedback and contributions
-
-Found a bug or have an idea to improve TranSlateX?
-
-- Open an issue to report a problem or suggest a feature.
-- Fork the repository and submit a pull request.
-- Share feedback about the user experience.
-
-Contributions and suggestions are welcome!
+- [ ] User authentication and personalized accounts.
+- [ ] Document translation support.
+- [ ] Voice input and real-time speech translation.
+- [ ] Expanded translation provider integrations.
+- [ ] Translation export functionality.
+- [ ] Deployment with a production-ready infrastructure.
 
 ---
 
+## 💡 What This Project Demonstrates
 
-<p align="center">
-  <b>🌍 TranSlateX — Breaking language barriers, one translation at a time.</b>
-</p>
-=======
-# CodeAlpha_TranSlateX
-🌍 A full-stack translation platform supporting 79 languages, built with React, TypeScript &amp; FastAPI. Features auto-detection, text-to-speech, translation history, and secure API integration.
->>>>>>> 03e362c5286205aba3ac9321a9cb0a3bd82a00c7
+TranSlateX showcases practical full-stack software development skills:
+
+- Building responsive frontend applications using React and TypeScript.
+- Developing REST APIs using Python and FastAPI.
+- Integrating frontend and backend services.
+- Managing application state and browser storage.
+- Implementing reusable UI components.
+- Organizing a maintainable project structure.
+- Writing and running automated backend tests.
+- Using Git and GitHub for version control.
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome!
+
+1. Fork this repository.
+2. Create a new feature branch.
+3. Commit your changes.
+4. Push your branch.
+5. Open a Pull Request.
+
+---
+
+## 👨‍💻 Author
+
+**Maple Rider Dev**
+
+GitHub: [@maple-rider-dev](https://github.com/maple-rider-dev)
+
+Project: [TranSlateX](https://github.com/maple-rider-dev/CodeAlpha_TranSlateX)
+
+---
+
+\<p align="center">   \<strong>🌐 TranSlateX\</strong>   \<br/>   \<i>Making the world more connected, one translation at a time.\</i>   \<br/>\<br/>   ⭐ If you find this project interesting, consider giving it a star! \</p>
